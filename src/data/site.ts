@@ -1,14 +1,14 @@
 // Fontes dos dados (consultadas em dez/2026):
 // - Perfil no Google ("Nutricionista Infantil Mariana Praetzel"): endereço (sala 405, Menino Deus), telefone, horários
-//   (segunda a sábado, 9h às 17h), formas de pagamento, nota 5,0 (21 avaliações), depoimentos, o retrato com o jaleco de
-//   frutinhas e as fotos do consultório.
+//   (segunda a sábado, 9h às 17h), formas de pagamento, nota 5,0 (21 avaliações), depoimentos e as fotos do consultório.
 // - Site no Canva (nutricionistamarianapraetzel.my.canva.site): CRN2 17356, formação (PUCRS e pós em Nutrição
 //   Materno-Infantil, mais de 4 anos de experiência), públicos atendidos, avaliação da seletividade em duas etapas,
 //   o que está incluído no acompanhamento, formas de pagamento e o e-book.
-// - Foto da seção "Sobre": enviada pelo estúdio.
+// - Fotos do hero e da seção "Sobre": enviadas pelo estúdio.
 // - Instagram @nutrimaripraetzel: "Te ajudo a transformar a relação da criança com a comida", "Online para todo o Brasil",
 //   "Presencial em Porto Alegre".
-// - Identidade visual: os arcos coloridos da parede do consultório (sálvia, pêssego, amarelo e coral) e o menta da marca.
+// - Identidade visual: os posts do Instagram (fundos rosados, rosé e vinho) e a parede do consultório (oliva, amarelo,
+//   laranja, coral e cinza).
 
 const googleProfile =
   "https://www.google.com/maps/place/Nutricionista+Infantil+Mariana+Praetzel/@-30.0602411,-51.2294913,17z/data=!4m6!3m5!1s0x9519790060fa115b:0xeb584f384b0abfe2!8m2!3d-30.0602411!4d-51.2294913!16s%2Fg%2F11ydn79ljy";
@@ -92,7 +92,7 @@ export const site = {
     "Nota 5,0 em 21 avaliações no Google",
   ],
   alts: {
-    hero: "Nutricionista Mariana Praetzel sorrindo, de braços cruzados, com jaleco rosa estampado de frutinhas, diante de arcos coloridos",
+    hero: "Nutricionista Mariana Praetzel sorrindo, com jaleco rosa estampado de frutinhas e um canudo de melancia na mão, diante de um mural de arcos em tons pastel",
     about: "Nutricionista Mariana Praetzel sorrindo, de braços cruzados e jaleco de frutinhas, no consultório com arcos em tons pastel, estante de livros infantis e janela",
     consultorio:
       "Consultório da nutricionista Mariana Praetzel, com parede verde, quadrinhos de frutas, arcos coloridos na parede e mesa com livros",

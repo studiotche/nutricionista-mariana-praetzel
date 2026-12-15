@@ -25,37 +25,38 @@
 }
 
 :root {
-  /* Identidade visual Mariana Praetzel, tirada dos arcos coloridos da parede do consultório e do site dela:
-     fundos creme (#F8F1E7 e #FDF9F3), verde-sálvia escuro (#5F6C2C) nos títulos em destaque e detalhes, coral (#B4503A)
-     nos botões e etiquetas, pêssego (#F4C3B1) e amarelo (#F2CF7A) sobre o verde-oliva dos blocos escuros (#4E5A2B)
-     e o menta da marca (#E4F0E8) nas seções claras. */
-  --ink: #3A2F2A;
-  --muted: #6B605A;
-  --cream: #F8F1E7;
-  --paper: #FDF9F3;
-  --papper: #FDF9F3;
-  --sage: #5F6C2C;
-  --sage-dark: #4E5A2B;
-  --sage-tint: #E4F0E8;
-  --btn-rose: #B4503A;
-  --btn-rose-hover: #9A4230;
-  --terracotta: #B4503A;
-  --terracotta-deep: #9A4230;
-  --terracotta-light: #F4C3B1;
-  /* Números da faixa de diferenciais, sobre o verde-oliva. */
-  --gold: #F2CF7A;
-  /* Coral nos detalhes: etiquetas das seções, setas, ícones do FAQ e marcadores. */
-  --pink: #A64934;
-  --pink-light: #F4C3B1;
-  --coral: #F4C3B1;
-  --line: rgba(95, 108, 44, 0.16);
-  /* Fundo dos blocos escuros (faixa de diferenciais, Sobre, contato e rodapé): verde-oliva. */
-  --block: #4E5A2B;
+  /* Identidade visual Mariana Praetzel, com as cores dos posts do Instagram dela (fundos rosados, rosé e vinho nos
+     títulos) e da parede do consultório (oliva, amarelo, laranja, coral e cinza):
+     fundos rosados (#F6E6DC e #FCF5F0), rosé-vinho (#A2484D) nos destaques dos títulos e nos botões, oliva (#5E6328)
+     nas etiquetas e ícones, pêssego (#F2C9B8) e amarelo (#EBC46C) sobre o oliva escuro dos blocos (#51551F)
+     e o rosa da parede dos posts (#F3DDD2) nas seções claras. */
+  --ink: #4A2C2A;
+  --muted: #74605B;
+  --cream: #F6E6DC;
+  --paper: #FCF5F0;
+  --papper: #FCF5F0;
+  --sage: #5E6328;
+  --sage-dark: #51551F;
+  --sage-tint: #F3DDD2;
+  --btn-rose: #A2484D;
+  --btn-rose-hover: #833A3E;
+  --terracotta: #A2484D;
+  --terracotta-deep: #833A3E;
+  --terracotta-light: #F2C9B8;
+  /* Números da faixa de diferenciais, sobre o oliva. */
+  --gold: #EBC46C;
+  /* Oliva nos detalhes: etiquetas das seções, setas, ícones do FAQ e marcadores. */
+  --pink: #5E6328;
+  --pink-light: #F2C9B8;
+  --coral: #F2C9B8;
+  --line: rgba(162, 72, 77, 0.16);
+  /* Fundo dos blocos escuros (faixa de diferenciais, Sobre, contato e rodapé): o oliva da parede, escurecido. */
+  --block: #51551F;
   --white: #ffffff;
   --serif: "Newsreader", Georgia, serif;
   --sans: "DM Sans", Arial, sans-serif;
   --display: var(--sans);
-  --shadow: 0 24px 70px rgba(58, 47, 42, 0.10);
+  --shadow: 0 24px 70px rgba(74, 44, 42, 0.10);
 }
 
 * {
@@ -222,7 +223,7 @@ a {
   display: flex;
   align-items: center;
   gap: 24px;
-  color: #3A2F2A;
+  color: #4A2C2A;
   font-size: .88rem;
   font-weight: 600;
 }
@@ -501,12 +502,12 @@ summary:focus-visible {
 }
 
 .about-copy h2 .highlight {
-  /* Pêssego (#F4C3B1) sobre o verde-oliva (#4E5A2B): contraste ~4,7:1 (AA). */
+  /* Pêssego (#F2C9B8) sobre o oliva (#51551F): contraste ~5,2:1 (AA). */
   color: var(--terracotta-light);
 }
 
 .contact-card h2 .highlight {
-  /* Creme (#F8F1E7) sobre o verde-oliva (#4E5A2B): contraste ~6,8:1 (AA). */
+  /* Rosado (#F6E6DC) sobre o oliva (#51551F): contraste ~6,4:1 (AA). */
   color: var(--cream);
 }
 
@@ -522,7 +523,7 @@ summary:focus-visible {
 .lead {
   max-width: 520px;
   margin: 26px 0 32px;
-  color: #3A2F2A;
+  color: #4A2C2A;
   font-size: clamp(1.02rem, 1.35vw, 1.16rem);
   line-height: 1.72;
 }
@@ -1083,7 +1084,7 @@ summary:focus-visible {
 
 .testimonial-card blockquote {
   margin: 22px 0 28px;
-  color: #3A2F2A;
+  color: #4A2C2A;
   font-family: var(--sans);
   font-size: 1rem;
   line-height: 1.55;
@@ -2325,11 +2326,11 @@ body.menu-open {
   color: var(--terracotta-deep);
 }
 
-/* Destaques dos títulos no verde-sálvia escuro: ~5,1:1 sobre o fundo claro.
-   Os textos pequenos (eyebrows) usam o coral --pink (~4,9:1 a 5,6:1). */
+/* Destaques dos títulos no rosé-vinho dos posts: ~4,5:1 a 5,5:1 sobre os fundos claros.
+   Os textos pequenos (eyebrows) usam o oliva --pink (~4,9:1 a 5,9:1). */
 .highlight,
 .hero h1 .highlight {
-  color: #5F6C2C;
+  color: #A2484D;
 }
 
 /* Selo "MP" do Sobre no pêssego da marca, com texto escuro. */
@@ -2338,8 +2339,8 @@ body.menu-open {
   color: var(--ink);
 }
 
-/* Detalhes no coral: etiquetas (eyebrows) das seções e do cartão do hero.
-   Coral #A64934 sobre os fundos claros e o menta: ~4,9:1 a 5,6:1 (AA); pêssego sobre o verde-oliva: ~4,7:1 (AA). */
+/* Detalhes no oliva: etiquetas (eyebrows) das seções e do cartão do hero.
+   Oliva #5E6328 sobre os fundos rosados: ~4,9:1 a 5,9:1 (AA); pêssego sobre o oliva escuro: ~5,2:1 (AA). */
 .eyebrow,
 .eyebrow-light,
 .services-section .eyebrow-light,
