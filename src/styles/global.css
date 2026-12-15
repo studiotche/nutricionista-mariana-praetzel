@@ -25,38 +25,36 @@
 }
 
 :root {
-  /* Identidade visual Mariana Praetzel, com as cores dos posts do Instagram dela (fundos rosados, rosé e vinho nos
-     títulos) e da parede do consultório (oliva, amarelo, laranja, coral e cinza):
-     fundos rosados (#F6E6DC e #FCF5F0), rosé-vinho (#A2484D) nos destaques dos títulos e nos botões, oliva (#5E6328)
-     nas etiquetas e ícones, pêssego (#F2C9B8) e amarelo (#EBC46C) sobre o oliva escuro dos blocos (#51551F)
-     e o rosa da parede dos posts (#F3DDD2) nas seções claras. */
-  --ink: #4A2C2A;
-  --muted: #74605B;
-  --cream: #F6E6DC;
-  --paper: #FCF5F0;
-  --papper: #FCF5F0;
-  --sage: #5E6328;
-  --sage-dark: #51551F;
-  --sage-tint: #F3DDD2;
+  /* Identidade visual Mariana Praetzel, com as cores dos posts do Instagram dela: fundos rosados e nude
+     (#F6E4D9 e #FCF4EF), rosé-vinho (#A2484D) nos destaques dos títulos, botões e ícones, o vinho escuro dos títulos
+     (#4A2626) no texto e nos blocos escuros (#5E2A2E), e pêssego (#F3CDBE) e areia (#EDC6A0) sobre o vinho. */
+  --ink: #4A2626;
+  --muted: #6F5753;
+  --cream: #F6E4D9;
+  --paper: #FCF4EF;
+  --papper: #FCF4EF;
+  --sage: #A2484D;
+  --sage-dark: #7E3539;
+  --sage-tint: #F4E1D6;
   --btn-rose: #A2484D;
-  --btn-rose-hover: #833A3E;
+  --btn-rose-hover: #7E3539;
   --terracotta: #A2484D;
-  --terracotta-deep: #833A3E;
-  --terracotta-light: #F2C9B8;
-  /* Números da faixa de diferenciais, sobre o oliva. */
-  --gold: #EBC46C;
-  /* Oliva nos detalhes: etiquetas das seções, setas, ícones do FAQ e marcadores. */
-  --pink: #5E6328;
-  --pink-light: #F2C9B8;
-  --coral: #F2C9B8;
+  --terracotta-deep: #7E3539;
+  --terracotta-light: #F3CDBE;
+  /* Números da faixa de diferenciais, sobre o vinho. */
+  --gold: #EDC6A0;
+  /* Rosé-vinho nos detalhes: etiquetas das seções, setas, ícones do FAQ e marcadores. */
+  --pink: #9A4448;
+  --pink-light: #F3CDBE;
+  --coral: #F3CDBE;
   --line: rgba(162, 72, 77, 0.16);
-  /* Fundo dos blocos escuros (faixa de diferenciais, Sobre, contato e rodapé): o oliva da parede, escurecido. */
-  --block: #51551F;
+  /* Fundo dos blocos escuros (faixa de diferenciais, Sobre, contato e rodapé): o vinho dos títulos dos posts. */
+  --block: #5E2A2E;
   --white: #ffffff;
   --serif: "Newsreader", Georgia, serif;
   --sans: "DM Sans", Arial, sans-serif;
   --display: var(--sans);
-  --shadow: 0 24px 70px rgba(74, 44, 42, 0.10);
+  --shadow: 0 24px 70px rgba(74, 38, 38, 0.10);
 }
 
 * {
@@ -223,7 +221,7 @@ a {
   display: flex;
   align-items: center;
   gap: 24px;
-  color: #4A2C2A;
+  color: #4A2626;
   font-size: .88rem;
   font-weight: 600;
 }
@@ -502,12 +500,12 @@ summary:focus-visible {
 }
 
 .about-copy h2 .highlight {
-  /* Pêssego (#F2C9B8) sobre o oliva (#51551F): contraste ~5,2:1 (AA). */
+  /* Pêssego (#F3CDBE) sobre o vinho (#5E2A2E): contraste ~7,7:1 (AAA). */
   color: var(--terracotta-light);
 }
 
 .contact-card h2 .highlight {
-  /* Rosado (#F6E6DC) sobre o oliva (#51551F): contraste ~6,4:1 (AA). */
+  /* Rosado (#F6E4D9) sobre o vinho (#5E2A2E): contraste ~9,2:1 (AAA). */
   color: var(--cream);
 }
 
@@ -523,7 +521,7 @@ summary:focus-visible {
 .lead {
   max-width: 520px;
   margin: 26px 0 32px;
-  color: #4A2C2A;
+  color: #4A2626;
   font-size: clamp(1.02rem, 1.35vw, 1.16rem);
   line-height: 1.72;
 }
@@ -1084,7 +1082,7 @@ summary:focus-visible {
 
 .testimonial-card blockquote {
   margin: 22px 0 28px;
-  color: #4A2C2A;
+  color: #4A2626;
   font-family: var(--sans);
   font-size: 1rem;
   line-height: 1.55;
@@ -2326,8 +2324,8 @@ body.menu-open {
   color: var(--terracotta-deep);
 }
 
-/* Destaques dos títulos no rosé-vinho dos posts: ~4,5:1 a 5,5:1 sobre os fundos claros.
-   Os textos pequenos (eyebrows) usam o oliva --pink (~4,9:1 a 5,9:1). */
+/* Destaques dos títulos no rosé-vinho dos posts: ~4,7:1 a 5,4:1 sobre os fundos claros.
+   Os textos pequenos (eyebrows) usam um rosé um pouco mais escuro, --pink (~5,0:1 a 5,6:1). */
 .highlight,
 .hero h1 .highlight {
   color: #A2484D;
@@ -2339,8 +2337,8 @@ body.menu-open {
   color: var(--ink);
 }
 
-/* Detalhes no oliva: etiquetas (eyebrows) das seções e do cartão do hero.
-   Oliva #5E6328 sobre os fundos rosados: ~4,9:1 a 5,9:1 (AA); pêssego sobre o oliva escuro: ~5,2:1 (AA). */
+/* Detalhes no rosé-vinho: etiquetas (eyebrows) das seções e do cartão do hero.
+   Rosé #9A4448 sobre os fundos rosados: ~5,0:1 a 5,6:1 (AA); pêssego sobre o vinho: ~7,7:1 (AAA). */
 .eyebrow,
 .eyebrow-light,
 .services-section .eyebrow-light,

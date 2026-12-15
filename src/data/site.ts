@@ -7,8 +7,7 @@
 // - Fotos do hero e da seção "Sobre": enviadas pelo estúdio.
 // - Instagram @nutrimaripraetzel: "Te ajudo a transformar a relação da criança com a comida", "Online para todo o Brasil",
 //   "Presencial em Porto Alegre".
-// - Identidade visual: os posts do Instagram (fundos rosados, rosé e vinho) e a parede do consultório (oliva, amarelo,
-//   laranja, coral e cinza).
+// - Identidade visual: os posts do Instagram (fundos rosados, rosé, vinho e pêssego).
 
 const googleProfile =
   "https://www.google.com/maps/place/Nutricionista+Infantil+Mariana+Praetzel/@-30.0602411,-51.2294913,17z/data=!4m6!3m5!1s0x9519790060fa115b:0xeb584f384b0abfe2!8m2!3d-30.0602411!4d-51.2294913!16s%2Fg%2F11ydn79ljy";

@@ -6,17 +6,17 @@ Base: template Astro do Studio Tchê (o mesmo dos sites da Lenara Limberger, Tal
 
 ## Identidade visual
 
-Juntamos as cores dos posts do Instagram dela (fundos rosados, rosé e vinho nos títulos) com as da parede do consultório (oliva, amarelo, laranja, coral e cinza):
+Cores tiradas dos posts do Instagram dela (fundos rosados, rosé, vinho e pêssego), sem verde:
 
 | Uso | Token | Cor |
 | --- | --- | --- |
-| Fundos rosados | `--cream` · `--paper` | `#F6E6DC` · `#FCF5F0` |
-| Texto (vinho escuro dos posts) | `--ink` | `#4A2C2A` |
-| Destaques dos títulos e botões (rosé-vinho) | `.highlight` · `--btn-rose` | `#A2484D` |
-| Etiquetas das seções e ícones (oliva da parede) | `--pink` · `--sage` | `#5E6328` |
-| Pêssego e amarelo sobre o escuro | `--terracotta-light` · `--gold` | `#F2C9B8` · `#EBC46C` |
-| Blocos escuros (diferenciais, Sobre, contato, rodapé) | `--block` | `#51551F` |
-| Seções claras em rosa | `--sage-tint` | `#F3DDD2` |
+| Fundos rosados e nude | `--cream` · `--paper` | `#F6E4D9` · `#FCF4EF` |
+| Texto (vinho escuro dos títulos dos posts) | `--ink` | `#4A2626` |
+| Destaques dos títulos, botões e ícones (rosé-vinho) | `.highlight` · `--btn-rose` | `#A2484D` |
+| Etiquetas das seções | `--pink` | `#9A4448` |
+| Pêssego e areia sobre o escuro | `--terracotta-light` · `--gold` | `#F3CDBE` · `#EDC6A0` |
+| Blocos escuros (diferenciais, Sobre, contato, rodapé) | `--block` | `#5E2A2E` |
+| Seções claras em rosa | `--sage-tint` | `#F4E1D6` |
 
 Todos os textos passam no contraste AA (4,5:1).
 
@@ -39,7 +39,7 @@ Os depoimentos são avaliações reais do Google, só com ajustes de pontuação
 
 ## Logo
 
-Não encontramos um logo dela publicado, então foi criado um logo provisório: três arcos (coral, oliva e amarelo, como a parede do consultório), "Mariana Praetzel" em Newsreader e "NUTRICIONISTA INFANTIL" em DM Sans. Se ela tiver um logo, vale substituir.
+Não encontramos um logo dela publicado, então foi criado um logo provisório: três arcos (pêssego, rosé e areia, nos tons dos posts dela), "Mariana Praetzel" em Newsreader e "NUTRICIONISTA INFANTIL" em DM Sans. Se ela tiver um logo, vale substituir.
 
 ## Imagens que mudam por cliente
 
@@ -52,7 +52,7 @@ Em `public/assets/images/`, todas em WebP:
 | Sobre a profissional | `sobre-mariana-praetzel.webp` | 920×1200 | Foto dela no consultório, enviada pelo estúdio (recorte centrado nela) |
 | Consultório | `consultorio-mariana-praetzel.webp` | 1160×760 | Google |
 | Cantinho das crianças | `atendimento-mariana-praetzel.webp` | 1160×760 | Google |
-| Folhas do fundo | `fundo-folhas-mariana-praetzel.webp` | 1183×376 | Folhas do template, em oliva |
+| Folhas do fundo | `fundo-folhas-mariana-praetzel.webp` | 1183×376 | Folhas do template, em rosé |
 | Favicon | `favicon-mariana-praetzel.webp` | 256×256 | Arcos do logo |
 
 ## Pendências antes da publicação definitiva
