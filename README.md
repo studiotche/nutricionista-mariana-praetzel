@@ -32,7 +32,7 @@ Todos os textos passam no contraste AA (4,5:1).
 Todos os dados estão em `src/data/site.ts`. Fontes usadas:
 
 - Perfil no Google ("Nutricionista Infantil Mariana Praetzel"): endereço (sala 405, Menino Deus), telefone, horários (segunda a sábado, 9h às 17h), formas de pagamento, nota 5,0 (21 avaliações), depoimentos, o retrato e as fotos do consultório.
-- Site no Canva ([nutricionistamarianapraetzel.my.canva.site](https://nutricionistamarianapraetzel.my.canva.site/site-nutricionista-mariana-praetzel)): CRN2 17356, formação (PUCRS e pós em Nutrição Materno-Infantil, mais de 4 anos de experiência), públicos atendidos, avaliação da seletividade em duas etapas, o que está incluído no acompanhamento, formas de pagamento, o e-book "Chega de Guerra à Mesa" e a foto da seção "Sobre".
+- Site no Canva ([nutricionistamarianapraetzel.my.canva.site](https://nutricionistamarianapraetzel.my.canva.site/site-nutricionista-mariana-praetzel)): CRN2 17356, formação (PUCRS e pós em Nutrição Materno-Infantil, mais de 4 anos de experiência), públicos atendidos, avaliação da seletividade em duas etapas, o que está incluído no acompanhamento, formas de pagamento e o e-book "Chega de Guerra à Mesa".
 - Instagram [@nutrimaripraetzel](https://www.instagram.com/nutrimaripraetzel/): "Te ajudo a transformar a relação da criança com a comida", online para todo o Brasil e presencial em Porto Alegre.
 
 Os depoimentos são avaliações reais do Google, só com ajustes de pontuação e digitação. Os valores das consultas (que estão no site do Canva) ficaram de fora: o site diz que eles são informados pelo WhatsApp.
@@ -49,7 +49,7 @@ Em `public/assets/images/`, todas em WebP:
 | --- | --- | --- | --- |
 | Fundo do hero (desktop e celular) | `hero-mariana-praetzel.webp` · `hero-mobile-mariana-praetzel.webp` | 1920×1000 · 860×900 | Retrato do Google recortado (sem o fundo cinza) sobre arcos desenhados nas cores do consultório |
 | Prévia de link (Open Graph) | `og-mariana-praetzel.webp` | 1200×630 | Hero + logo |
-| Sobre a profissional | `sobre-mariana-praetzel.webp` | 920×1200 | Foto do site do Canva (original de 533×800, ampliada) |
+| Sobre a profissional | `sobre-mariana-praetzel.webp` | 920×1200 | Foto dela no consultório, enviada pelo estúdio (recorte centrado nela) |
 | Consultório | `consultorio-mariana-praetzel.webp` | 1160×760 | Google |
 | Cantinho das crianças | `atendimento-mariana-praetzel.webp` | 1160×760 | Google |
 | Folhas do fundo | `fundo-folhas-mariana-praetzel.webp` | 1183×376 | Folhas do template, em sálvia |
@@ -57,7 +57,6 @@ Em `public/assets/images/`, todas em WebP:
 
 ## Pendências antes da publicação definitiva
 
-- **Foto do "Sobre":** a do Canva só existe em 533×800; uma versão maior deixaria a imagem mais nítida.
 - **Logo oficial** e **e-mail** de contato, se existirem.
 - **Instagram:** o site do Canva cita @nutrimarianapraetzel, mas o perfil ativo é @nutrimaripraetzel (usado no site).
 

@@ -4,7 +4,8 @@
 //   frutinhas e as fotos do consultório.
 // - Site no Canva (nutricionistamarianapraetzel.my.canva.site): CRN2 17356, formação (PUCRS e pós em Nutrição
 //   Materno-Infantil, mais de 4 anos de experiência), públicos atendidos, avaliação da seletividade em duas etapas,
-//   o que está incluído no acompanhamento, formas de pagamento, o e-book e a foto da seção "Sobre".
+//   o que está incluído no acompanhamento, formas de pagamento e o e-book.
+// - Foto da seção "Sobre": enviada pelo estúdio.
 // - Instagram @nutrimaripraetzel: "Te ajudo a transformar a relação da criança com a comida", "Online para todo o Brasil",
 //   "Presencial em Porto Alegre".
 // - Identidade visual: os arcos coloridos da parede do consultório (sálvia, pêssego, amarelo e coral) e o menta da marca.
@@ -92,7 +93,7 @@ export const site = {
   ],
   alts: {
     hero: "Nutricionista Mariana Praetzel sorrindo, de braços cruzados, com jaleco rosa estampado de frutinhas, diante de arcos coloridos",
-    about: "Nutricionista Mariana Praetzel sorrindo, com jaleco de frutinhas e um canudo de melancia na mão, diante de arcos em tons pastel",
+    about: "Nutricionista Mariana Praetzel sorrindo, de braços cruzados e jaleco de frutinhas, no consultório com arcos em tons pastel, estante de livros infantis e janela",
     consultorio:
       "Consultório da nutricionista Mariana Praetzel, com parede verde, quadrinhos de frutas, arcos coloridos na parede e mesa com livros",
     atendimento:
