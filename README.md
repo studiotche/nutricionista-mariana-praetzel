@@ -39,7 +39,7 @@ Os depoimentos são avaliações reais do Google, só com ajustes de pontuação
 
 ## Logo
 
-Não encontramos um logo dela publicado, então foi criado um logo provisório: três arcos (pêssego, rosé e areia, nos tons dos posts dela), "Mariana Praetzel" em Newsreader e "NUTRICIONISTA INFANTIL" em DM Sans. Se ela tiver um logo, vale substituir.
+O emblema dos passarinhos no ninho (mãe e filhote) foi enviado pelo estúdio e vetorizado em SVG, com as cores originais. Ao lado dele vão "Mariana Praetzel" em Newsreader e "NUTRICIONISTA INFANTIL" em DM Sans. A versão para fundo escuro (`-branco.svg`) mantém o emblema colorido e troca o nome por branco e pêssego. O favicon é o emblema sobre o fundo rosado.
 
 ## Imagens que mudam por cliente
 
@@ -53,11 +53,11 @@ Em `public/assets/images/`, todas em WebP:
 | Consultório | `consultorio-mariana-praetzel.webp` | 1160×760 | Google |
 | Cantinho das crianças | `atendimento-mariana-praetzel.webp` | 1160×760 | Google |
 | Folhas do fundo | `fundo-folhas-mariana-praetzel.webp` | 1183×376 | Folhas do template, em rosé |
-| Favicon | `favicon-mariana-praetzel.webp` | 256×256 | Arcos do logo |
+| Favicon | `favicon-mariana-praetzel.webp` | 256×256 | Emblema do logo |
 
 ## Pendências antes da publicação definitiva
 
-- **Logo oficial** e **e-mail** de contato, se existirem.
+- **E-mail** de contato, se existir.
 - **Instagram:** o site do Canva cita @nutrimarianapraetzel, mas o perfil ativo é @nutrimaripraetzel (usado no site).
 
 ## Desenvolvimento
